@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rusher's Cafe</title>
+    <style>
+        /* Reset styles */
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            height: 100%;
+            width: 100%;
+        }
+
+        /* Background style */
+        body {
+            background: url('images/cafe.jpg') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            backdrop-filter: blur(5px);
+        }
+
+        /* Main container style */
+        .welcome-container {
+            text-align: center;
+            background: rgba(0, 0, 0, 0.7); /* Transparent black background */
+            padding: 30px 20px;
+            border-radius: 15px;
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 90%;
+        }
+
+        /* Cafe logo or image */
+        .cafe-image {
+            width: 100%;
+            max-width: 350px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            
+        }
+
+        /* Heading style */
+        h1 {
+            font-size: 3rem;
+            margin: 10px 0;
+            color: #f4d03f; /* Golden color for elegance */
+        }
+
+        /* Subtitle style */
+        p {
+            font-size: 1.2rem;
+            margin: 10px 0 25px;
+            color: #f8f8f8;
+        }
+
+        /* Button styling */
+        .menu-button {
+            background-color: #ff7f50;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            text-transform: uppercase;
+            transition: transform 0.2s ease, background-color 0.3s ease;
+        }
+
+        .menu-button:hover {
+            background-color: #e0664b;
+            transform: scale(1.05);
+        }
+
+        /* Footer style */
+        .footer {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #ddd;
+        }
+    </style>
+</head>
+<body>
+    <div class="welcome-container">
+        <img src="images/logo.jpeg" alt="Rusher's Cafe" class="cafe-image">
+        <h1>Welcome to Rusher's Cafe</h1>
+        <p>Indulge in the aroma of freshly brewed coffee, delicious pastries, and cozy vibes.</p>
+        <button class="menu-button" onclick="window.location.href='menu.html'">View Menu</button>
+        <div class="footer">
+            <p>Open daily: 8:00 AM - 10:00 PM</p>
+            <p>123 Coffee Street, Vadodara</p>
+            <p>Call us: +91 99000 99000<p>
+        </div>
+    </div>
+</body>
+</html>
